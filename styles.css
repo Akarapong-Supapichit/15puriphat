@@ -1,0 +1,8 @@
+.body{
+  display: flex;
+}
+.content{
+  display: grid;
+  grid-template-columns: 25% 75%;
+  background-color: #e5b4b4;  
+}
